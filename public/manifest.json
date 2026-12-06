@@ -1,0 +1,16 @@
+{
+  "name": "Ninaivosai",
+  "short_name": "Ninaivosai",
+  "description": "Empathetic AI interviews, 3-clip voice preservation across nine Indian languages and English powered by Gnani AI, and AES-256 time-locked memory capsules.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9fafc",
+  "theme_color": "#ff5924",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
