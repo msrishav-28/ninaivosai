@@ -1,0 +1,11 @@
+pmOnFail: ignore
+
+minimumReleaseAgeExclude:
+  - '@next/*'
+  - next
+
+allowBuilds:
+  protobufjs: false
+
+overrides:
+  'source-map-js': '>=1.2.2'
